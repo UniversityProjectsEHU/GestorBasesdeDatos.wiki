@@ -5,7 +5,8 @@ Una carpeta 'root' o raíz desde donde se ejecutará el gestor, dentro tendremos
 # 
  En el archivo def se definirá la estructura de la tabla de la siguiente manera: "nombre_atributo tipo_atributo Es PK(true/false),", por ejemplo --> id int true,.
  En el archivo data se almacenará el contenido de la tabla separando las tuplas por punto y coma, y los atributos se separarán por comas de la siguiente manera:
-"dato_columna_1.1,dato_columna1.2,dato_columna1.3;dato_columna_2.1,dato_columna2.2,dato_columna2.3"
+"dato_columna_1.1,dato_columna1.2,dato_columna1.3 //Salto de línea entre tuplas
+dato_columna_2.1,dato_columna2.2,dato_columna2.3"
 # 
 Además se ha decidido que si el cliente manda una Query esta pasará al server, este la parseará y dependiendo de la sentencia que sea la mandaremos a un método que ejecutará la sentencia por lo que tendremos un método por sentencia.
 ## 
